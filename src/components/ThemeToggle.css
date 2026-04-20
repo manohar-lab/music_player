@@ -1,0 +1,56 @@
+.theme-toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 12px;
+  padding: 8px 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: #fff;
+  font-size: 18px;
+}
+
+.theme-toggle:hover {
+  background: rgba(255, 255, 255, 0.15);
+  border-color: rgba(255, 255, 255, 0.3);
+  transform: scale(1.05);
+}
+
+.toggle-track {
+  display: flex;
+  align-items: center;
+  width: 36px;
+  height: 20px;
+  background: rgba(100, 200, 255, 0.3);
+  border-radius: 10px;
+  position: relative;
+  transition: all 0.3s ease;
+  border: 1px solid rgba(100, 200, 255, 0.5);
+}
+
+.theme-toggle:hover .toggle-track {
+  background: rgba(100, 200, 255, 0.4);
+  box-shadow: 0 0 15px rgba(100, 200, 255, 0.4);
+}
+
+.toggle-thumb {
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  background: radial-gradient(135deg, #64c8ff 0%, #0099ff 100%);
+  border-radius: 50%;
+  left: 2px;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 10px rgba(100, 200, 255, 0.6);
+}
+
+.theme-toggle:active .toggle-thumb {
+  box-shadow: 0 0 20px rgba(100, 200, 255, 1);
+}
+
+.toggle-icon {
+  display: inline-block;
+  font-size: 12px;
+}
